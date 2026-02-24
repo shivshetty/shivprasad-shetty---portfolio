@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+build/
+dist/
+
+# Test coverage
+coverage/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.stackdump
+
+# Logs
+*.log
+
+# Environment variables
+.env*
+!.env.example
+
+# Editor/IDE files (optional - uncomment if needed)
+# .vscode/
+# .idea/
+# *.swp
+# *.swo
+# *~
